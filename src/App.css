@@ -1,0 +1,15 @@
+.home {
+  background: linear-gradient(120deg, #e0f7fa, #ffffff);
+}
+
+.program {
+  background: linear-gradient(120deg, #ffffff, #f0f8ff);
+}
+
+.about {
+  background: linear-gradient(120deg, #fffaf0, #ffffff);
+}
+
+.contact {
+  background: linear-gradient(120deg, #f0fff0, #ffffff);
+}

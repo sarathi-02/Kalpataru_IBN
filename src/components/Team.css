@@ -1,0 +1,330 @@
+.team-section {
+  padding: 100px 10%;
+  background: linear-gradient(135deg, #f0fcff, #e0f7fa);
+  text-align: center;
+}
+
+.team-header h2 {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #16a085;
+  margin-bottom: 10px;
+}
+
+.team-header p {
+  font-size: 1.1rem;
+  color: #555;
+  margin-bottom: 60px;
+}
+
+/* Cards Grid */
+.team-cards {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr); /* 5 cards per row on desktop */
+  gap: 30px;
+  justify-items: center;
+}
+
+/* Individual Card */
+.team-card {
+  background: linear-gradient(145deg, #ffffff, #f0fcff);
+  border-radius: 25px;
+  padding: 25px 20px 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  transition: all 0.4s ease;
+  text-align: center;
+  cursor: pointer;
+}
+.team-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* equal cards */
+  gap: 20px;
+  justify-content: center;
+  align-items: stretch;
+  margin-top: 30px;
+}
+
+.team-card {
+  background: #111;
+  border-radius: 15px;
+  padding: 20px;
+  text-align: center;
+  color: #fff;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.team-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 20px rgba(0, 255, 127, 0.5);
+}
+
+.team-img-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.team-img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #00ff7f;
+  transition: all 0.4s ease;
+}
+
+.team-card:hover .team-img {
+  border-radius: 15px; /* turns square on hover */
+  transform: scale(1.05);
+}
+
+
+.team-card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 16px 40px rgba(0,0,0,0.15);
+}
+
+/* Image Wrapper */
+/* Image Wrapper */
+.team-img-wrapper {
+  width: 120px;          /* fixed size for uniformity */
+  height: 120px;         /* fixed size for uniformity */
+  margin: 0 auto 15px;
+  border-radius: 50%;    /* circular shape */
+  overflow: hidden;      /* crop excess */
+  box-shadow: 0 6px 20px rgba(26, 188, 156, 0.15);
+  transition: all 0.4s ease;
+}
+
+/* Profile Image */
+.team-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;     /* ensures image fills wrapper without distortion */
+  object-position: center; /* centers the focal point */
+  border-radius: 50%;
+  transition: all 0.4s ease;
+}
+
+
+/* Hover Effect */
+.team-card:hover .team-img-wrapper {
+  transform: scale(1.2);
+  box-shadow: 0 12px 35px rgba(26, 188, 156, 0.35);
+}
+
+
+.team-card:hover .team-img-wrapper {
+  transform: scale(1.2);
+  box-shadow: 0 12px 35px rgba(26, 188, 156, 0.35);
+}
+
+/* Profile Image */
+.team-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  transition: all 0.4s ease;
+}
+
+/* Text */
+.team-card h3 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #16a085;
+  margin-bottom: 5px;
+}
+
+.team-card h4 {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.team-card p {
+  font-size: 0.9rem;
+  color: #444;
+  line-height: 1.5;
+}
+/* Image Wrapper */
+.team-img-wrapper {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto 15px;
+  border-radius: 50%;        /* circular by default */
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(26, 188, 156, 0.15);
+  transition: all 0.5s ease; /* smooth transition */
+}
+
+/* Profile Image */
+.team-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 50%;
+  transition: all 0.5s ease; /* smooth transition */
+}
+
+/* Hover Effect: Circular → Stylish Square */
+.team-card:hover .team-img-wrapper {
+  border-radius: 15px;       /* slightly rounded square */
+  transform: scale(1.15) rotate(3deg); /* pop + subtle rotation */
+  box-shadow: 0 12px 35px rgba(26, 188, 156, 0.35);
+}
+
+.team-card:hover .team-img {
+  border-radius: 15px;       /* match wrapper */
+}
+/* Image Wrapper */
+.team-img-wrapper {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto 15px;
+  border-radius: 50%;          /* circular by default */
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(26, 188, 156, 0.15);
+  transition: all 0.5s ease;
+  position: relative;
+}
+
+/* Profile Image */
+.team-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;         /* fill container */
+  object-position: top center; /* show more of the top (keeps hair visible) */
+  border-radius: 50%;
+  transition: all 0.5s ease;
+}
+
+
+/* Role Text */
+.team-card h4 {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #555;
+  margin-bottom: 10px;
+  transition: all 0.5s ease;
+}
+
+/* Hover: Circular → Stylish Square + Role Highlight */
+.team-card:hover .team-img-wrapper {
+  border-radius: 15px;         /* rounded square */
+  transform: scale(1.15) rotate(3deg);
+  box-shadow: 0 12px 35px rgba(26, 188, 156, 0.35);
+}
+
+.team-card:hover .team-img {
+  border-radius: 15px;
+}
+
+.team-card:hover h4 {
+  color: #16a085;             /* highlight role */
+  font-weight: 600;
+  font-size: 1rem;
+}
+.team-card {
+  background: #fff; /* or whatever your card bg is */
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  transition: all 0.4s ease; /* smooth transition */
+  position: relative;
+  overflow: hidden;
+  border: 2px solid transparent; /* start transparent */
+}
+
+/* Green outline with smooth animation on hover */
+.team-card:hover {
+  border: 2px solid #00ff7f; /* neon green outline */
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+/* Wrapper keeps the card layout intact */
+.team-img-wrapper {
+  position: relative;
+  width: 150px;
+  height: 150px;
+  margin: 0 auto 15px auto;
+  border-radius: 50%; /* circular initially */
+  overflow: hidden;
+  transition: all 0.4s ease;
+}
+
+/* Image inside wrapper */
+.team-img-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%; /* circular initially */
+  transition: all 0.4s ease;
+}
+
+/* Hover: make image a rounded square and zoom slightly */
+.team-card:hover .team-img-wrapper img {
+  border-radius: 15px; /* rounded square */
+  transform: scale(1.05); /* subtle zoom */
+}
+
+
+/* Animation for cards */
+@keyframes cardFadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(40px) scale(0.95);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Apply animation to all cards */
+.team-card {
+  opacity: 0;
+  animation: cardFadeUp 0.8s ease forwards;
+}
+
+/* Stagger effect: delay each card */
+.team-card:nth-child(1) { animation-delay: 0.2s; }
+.team-card:nth-child(2) { animation-delay: 0.4s; }
+.team-card:nth-child(3) { animation-delay: 0.6s; }
+.team-card:nth-child(4) { animation-delay: 0.8s; }
+.team-card:nth-child(5) { animation-delay: 1s; }
+.team-card:nth-child(6) { animation-delay: 1.2s; }
+.team-card:nth-child(7) { animation-delay: 1.4s; }
+.team-card:nth-child(8) { animation-delay: 1.6s; }
+.team-card:nth-child(9) { animation-delay: 1.8s; }
+.team-card:nth-child(10) { animation-delay: 2s; }
+.team-card:nth-child(11) { animation-delay: 2.2s; }
+.team-card:nth-child(12) { animation-delay: 2.4s; }
+.team-card:nth-child(13) { animation-delay: 2.6s; }
+.team-card:nth-child(14) { animation-delay: 2.8s; }
+.team-card:nth-child(15) { animation-delay: 3s; }
+
+
+
+
+/* Responsive */
+@media (max-width: 1200px) {
+  .team-cards {
+    grid-template-columns: repeat(3, 1fr); /* 3 cards per row on medium screens */
+  }
+}
+
+@media (max-width: 800px) {
+  .team-cards {
+    grid-template-columns: repeat(2, 1fr); /* 2 cards per row on tablets */
+  }
+}
+
+@media (max-width: 500px) {
+  .team-cards {
+    grid-template-columns: 1fr; /* 1 card per row on mobile */
+  }
+}

@@ -1,0 +1,200 @@
+.contact {
+  padding: 80px 10%;
+  background: linear-gradient(135deg, #e0f7fa, #f1f8e9);
+  color: #333;
+}
+
+.contact-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.contact-header h2 {
+  font-size: 2.5rem;
+  color: #004d40;
+  text-shadow: 0 0 10px rgba(0, 150, 136, 0.4);
+}
+
+.contact-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 40px;
+  align-items: stretch; /* ensures equal height */
+}
+
+.contact-form,
+.contact-info {
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  padding: 30px;
+  transition: transform 0.3s ease;
+}
+
+.contact-form:hover,
+.contact-info:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+.contact-form form {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  margin-bottom: 15px;
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  outline: none;
+  font-size: 1rem;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #009688;
+  box-shadow: 0 0 8px rgba(0,150,136,0.3);
+}
+
+.contact-form .btn {
+  align-self: flex-start;
+  background: linear-gradient(135deg, #00796b, #26a69a);
+  color: #fff;
+  padding: 12px 30px;
+  border-radius: 30px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0 0 15px rgba(0,150,136,0.5);
+}
+
+.contact-form .btn:hover {
+  background: linear-gradient(135deg, #004d40, #009688);
+  transform: scale(1.05);
+  box-shadow: 0 0 25px rgba(0,150,136,0.8);
+}
+
+.contact-info h3 {
+  color: #00796b;
+  margin-bottom: 15px;
+}
+
+.contact-info p {
+  margin: 10px 0;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+.social-card {
+  background: #fff;
+  padding: 25px 20px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  text-align: center;
+  max-width: 400px; /* ensures card doesn’t get too wide */
+  margin: 0 auto; /* center horizontally */
+}
+
+.social-card h3 {
+  font-size: 1.8rem;
+  color: #00796b;
+  margin-bottom: 15px;
+}
+
+.social-card p {
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+/* Icon container inside card */
+.social-card .social-icons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap; /* wrap if too many icons */
+  gap: 15px; /* spacing between icons */
+}
+
+/* Individual icons */
+.social-card .social-icons a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: #00796b;
+  color: #fff;
+  font-size: 1.4rem;
+  transition: transform 0.3s, box-shadow 0.3s, background 0.3s;
+}
+
+.social-card .social-icons a:hover {
+  transform: scale(1.2);
+  box-shadow: 0 4px 15px rgba(0,150,136,0.6);
+  background: #004d40;
+}
+
+/* Responsive: stack icons vertically on small screens */
+@media (max-width: 480px) {
+  .social-card .social-icons {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+
+.social-links {
+  margin-top: 20px;
+  display: flex;
+  gap: 15px;
+}
+
+.social-links a {
+  font-size: 1.5rem;
+  transition: transform 0.3s, color 0.3s;
+}
+
+.social-links a:hover {
+  transform: scale(1.2);
+  color: #00796b;
+}
+.social-icons {
+  display: flex;
+  justify-content: center; /* center horizontally */
+  gap: 20px; /* spacing between icons */
+  margin-top: 20px;
+}
+
+.social-icons a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%; /* circle button */
+  background: #00796b; /* base color */
+  color: #fff;
+  font-size: 1.5rem;
+  text-decoration: none;
+  transition: transform 0.3s, box-shadow 0.3s, background 0.3s;
+}
+
+.social-icons a:hover {
+  transform: scale(1.2); /* zoom effect */
+  box-shadow: 0 4px 20px rgba(0,150,136,0.6); /* glow effect */
+  background: #004d40; /* darker shade on hover */
+}
+
+/* Responsive: stack vertically on small screens */
+@media (max-width: 480px) {
+  .social-icons {
+    flex-direction: column;
+    gap: 15px;
+  }
+}
+

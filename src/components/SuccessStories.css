@@ -1,0 +1,261 @@
+.success-stories {
+  padding: 100px 10%;
+  background: linear-gradient(135deg, #f0f8ff, #e0f7fa);
+  text-align: center;
+}
+
+.success-header h2 {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #16a085;
+  margin-bottom: 10px;
+  animation: fadeInDown 1s ease;
+}
+
+.success-header p {
+  font-size: 1.1rem;
+  color: #555;
+  margin-bottom: 60px;
+  animation: fadeInDown 1.2s ease;
+}
+
+/* Cards grid */
+.success-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+/* Individual Card */
+.success-card {
+  background: linear-gradient(145deg, #ffffff, #f0fcff);
+  border-radius: 25px;
+  padding: 40px 25px 25px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transition: all 0.4s ease;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  opacity: 0;
+  animation: fadeInUp 0.8s forwards;
+}
+
+.success-card:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* Image wrapper for styling */
+.success-img-wrapper {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  padding: 5px;
+  background: linear-gradient(135deg, #1abc9c, #16a085);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 20px rgba(26, 188, 156, 0.15);
+  transition: all 0.4s ease;
+}
+
+.success-img-wrapper:hover {
+  transform: scale(1.1) rotate(5deg);
+}
+
+.success-img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* Text */
+.success-card h3 {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #16a085;
+  margin-bottom: 5px;
+}
+
+.success-card h4 {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.success-card p {
+  font-size: 1rem;
+  color: #444;
+  line-height: 1.6;
+}
+
+/* Animations */
+@keyframes fadeInUp {
+  0% { opacity: 0; transform: translateY(30px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInDown {
+  0% { opacity: 0; transform: translateY(-20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .success-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .success-img-wrapper {
+    width: 100px;
+    height: 100px;
+  }
+  .success-img {
+    width: 90px;
+    height: 90px;
+  }
+}
+
+@media (max-width: 600px) {
+  .success-cards {
+    grid-template-columns: 1fr;
+  }
+  .success-img-wrapper {
+    width: 90px;
+    height: 90px;
+  }
+  .success-img {
+    width: 80px;
+    height: 80px;
+  }
+}
+.success-card {
+  background: linear-gradient(145deg, #ffffff, #f0fcff);
+  border-radius: 25px;
+  padding: 40px 25px 25px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transition: all 0.4s ease;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  opacity: 0;
+  animation: fadeInUp 0.8s forwards;
+  backdrop-filter: blur(0px);
+}
+
+/* Hover effect for the whole card */
+.success-card:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.15);
+  backdrop-filter: blur(5px);
+}
+
+/* Image wrapper */
+.success-img-wrapper {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  padding: 5px;
+  background: linear-gradient(135deg, #1abc9c, #16a085);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 20px rgba(26, 188, 156, 0.15);
+  transition: all 0.5s ease;
+  position: relative;
+  z-index: 2;
+}
+
+/* Image hover */
+.success-card:hover .success-img-wrapper {
+  transform: scale(1.3) rotate(5deg);
+  box-shadow: 0 15px 35px rgba(26, 188, 156, 0.4);
+}
+
+/* Image itself */
+.success-img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  transition: all 0.5s ease;
+}
+
+/* Highlight text on card hover */
+.success-card:hover h3,
+.success-card:hover h4,
+.success-card:hover p {
+  color: #1abc9c;
+  text-shadow: 0 2px 10px rgba(26, 188, 156, 0.3);
+}
+
+/* Text */
+.success-card h3 {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #16a085;
+  margin-bottom: 5px;
+  transition: all 0.4s ease;
+}
+
+.success-card h4 {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #555;
+  margin-bottom: 15px;
+  transition: all 0.4s ease;
+}
+
+.success-card p {
+  font-size: 1rem;
+  color: #444;
+  line-height: 1.6;
+  transition: all 0.4s ease;
+}
+/* Image wrapper */
+.success-img-wrapper {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto 20px;
+  border-radius: 50%; /* Circular by default */
+  padding: 5px;
+  background: linear-gradient(135deg, #1abc9c, #16a085);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 20px rgba(26, 188, 156, 0.15);
+  transition: all 0.5s ease;
+  position: relative;
+  z-index: 2;
+}
+
+/* On card hover: image wrapper becomes square */
+.success-card:hover .success-img-wrapper {
+  width: 140px; /* slightly larger */
+  height: 140px;
+  border-radius: 20px; /* stylish rounded square */
+  transform: rotate(5deg) scale(1.2);
+  box-shadow: 0 15px 35px rgba(26, 188, 156, 0.4);
+}
+
+/* Image itself */
+.success-img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%; /* Circular by default */
+  object-fit: cover;
+  transition: all 0.5s ease;
+}
+
+/* On hover: image itself becomes square inside wrapper */
+.success-card:hover .success-img {
+  border-radius: 15px; /* rounded square inside wrapper */
+  transform: scale(1.05);
+}
+
+

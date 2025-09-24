@@ -1,0 +1,155 @@
+.program {
+  padding: 100px 10%;
+  background: linear-gradient(135deg, #f0f8ff, #e0f7fa); /* soft elegant gradient */
+  text-align: center;
+  position: relative;
+}
+
+/* Header */
+.program-header h2 {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #1abc9c;
+  margin-bottom: 15px;
+  animation: fadeInDown 1s ease;
+}
+
+.program-header p {
+  font-size: 1.2rem;
+  color: #555;
+  margin-bottom: 60px;
+  animation: fadeInDown 1.2s ease;
+}
+
+/* Card Grid */
+.program-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+/* Card */
+.card {
+  background: linear-gradient(145deg, #ffffff, #f0fcff);
+  border-radius: 25px;
+  padding: 40px 25px 25px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  transition: all 0.5s ease;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.card::before {
+  content: "";
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(60deg, #1abc9c, #16a085, #2ecc71, #1abc9c);
+  opacity: 0;
+  transition: opacity 0.6s ease;
+  transform: rotate(30deg);
+  z-index: 0;
+}
+
+.card:hover::before {
+  opacity: 0.1;
+}
+
+/* Icon Image */
+.card-img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 20px;
+  padding: 12px;
+  background: white;
+  border: 2px solid #1abc9c;
+  box-shadow: 0 6px 20px rgba(26, 188, 156, 0.15);
+  transition: all 0.4s ease;
+  position: relative;
+  z-index: 1;
+}
+
+.card:hover .card-img {
+  transform: scale(1.2) rotate(8deg);
+  box-shadow: 0 12px 30px rgba(26, 188, 156, 0.4);
+}
+
+/* Title */
+.card h3 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #16a085;
+  margin-bottom: 15px;
+  position: relative;
+  z-index: 1;
+}
+
+/* Description */
+.card p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #444;
+  position: relative;
+  z-index: 1;
+  margin-bottom: 20px;
+}
+
+/* Learn More Button */
+.learn-btn {
+  padding: 12px 30px;
+  background: #1abc9c;
+  color: #fff;
+  border: none;
+  border-radius: 30px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  z-index: 1;
+  position: relative;
+}
+
+.learn-btn:hover {
+  background: #16a085;
+  transform: scale(1.05);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+}
+
+/* Animations */
+@keyframes fadeInUp {
+  0% { opacity: 0; transform: translateY(30px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInDown {
+  0% { opacity: 0; transform: translateY(-20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .program-cards {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+  }
+  .card-img {
+    width: 90px;
+    height: 90px;
+  }
+}
+
+@media (max-width: 600px) {
+  .program-cards {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+  .card-img {
+    width: 80px;
+    height: 80px;
+  }
+}
